@@ -2,9 +2,9 @@
 
 Tune or combine? Elastic distance classifiers for time series
 How to run
-''' bash
+``` bash
 Put coursework3_setup.py and coursework3_greedy.py from the course repository in code/, then run from the top-level folder:
-'''
+```
 bash
 pip install aeon==[VERSION] numpy==[VERSION] scikit-learn==[VERSION]
 python code/run_all.py
