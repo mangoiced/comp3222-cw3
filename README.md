@@ -13,6 +13,7 @@ The zip file contains:
 - code/coursework3_greedy.py : Greedy selection implementation (from the course repository)
 - code/coursework3_setup.py : DATASETS, DISTANCES, DTW_WINDOWS, GRIDS, N_RESAMPLES, load_resample(from the course repository)
 - README.md
+- coursework_analysis.ipynb : Jupyter notebook showing figures and tables used in my analysis for paper.pdf
 
 ## How to run
 ``` bash
@@ -79,5 +80,5 @@ DTW windows are shown as proportions of series length (0, 0.01, …, 1).
 
 
 ## Generative AI
-I used copilot to read to coursework instructions to understand what is expected for each part, I also used claude to help me code writing my results into a csv file and asked to explain how to code for each strategy.
+I used copilot to read to coursework instructions to understand what is expected for each part, I also used claude to help me code writing my results into a csv file and asked to explain how to code for each strategy. I used chatgpt to aid me in coding my figures and tables in the jupyter notebook.
 
