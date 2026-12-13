@@ -29,6 +29,7 @@ python code/case_study.py # write files that contain figures and tables for anal
 
 ## Software Environment 
 The implementation uses the libraries:
+Need to pip install matplotlib for case_study.py the rest of the libraries are libraries from the coursework repo:
 - Numpy: Array operations, distance matrix handling
 - aeon: For aeon.distances.pairwise_distance`, `aeon.datasets`, `aeon.benchmarking.resampling'
 - scikit-learn: For the accuracy and balanced accuracy metrics
