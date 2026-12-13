@@ -9,6 +9,7 @@ The zip file contains:
 - code/run_all.py : produces results.csv for all datasets with all resamples for both part A and part B
 - code/part_a.py : performs on case study GunPoint dataset resample 0 and writes to part_a_results.csv
 - code/part_b.py : performs on case study GunPoint dataset resample 0 and writes to part_b_results.csv
+- code/case_study.py : performs output graphs for GunPoint case study specific to question.
 - code/coursework3_greedy.py : Greedy selection implementation (from the course repository)
 - code/coursework3_setup.py : DATASETS, DISTANCES, DTW_WINDOWS, GRIDS, N_RESAMPLES, load_resample(from the course repository)
 - README.md
@@ -23,6 +24,7 @@ coursework3_setup.py and coursework3_greedy.py is from the course repository
 ``` bash 
 python code/part_a.py   # writes part_a_results.csv
 python code/part_b.py   # writes part_b_results.csv
+python code/case_study.py # write files that contain figures and tables for analysis
 ```
 
 ## Software Environment 
@@ -61,7 +63,7 @@ Tuning, weighting and selection use LOOCV on the training data only. The test da
 
 requirements and rules from the instructions are adhered to.
 
-## Output
+## Output of results.csv
 strategy ∈ {A_full, A_tuned, A_grid, A_top_m, A_bagged, B_best, B_full, B_weighted, B_greedy}.
 
 accuracy and balanced_accuracy are given to 4 decimal places.
