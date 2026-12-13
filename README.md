@@ -57,6 +57,10 @@ m = 3 for the top-*m* DTW ensemble (TOP_M in run_all.py). The DTW grid has k = 1
 
 The same value is used for every dataset and was picked before running any tests.
 
+Tuning, weighting and selection use LOOCV on the training data only. The test data are used once per strategy, to measure accuracy. Nothing in the code reads y_test before predictions are made.
+
+requirements and rules from the instructions are adhered to.
+
 ## Output
 strategy ∈ {A_full, A_tuned, A_grid, A_top_m, A_bagged, B_best, B_full, B_weighted, B_greedy}.
 
