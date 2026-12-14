@@ -80,5 +80,5 @@ DTW windows are shown as proportions of series length (0, 0.01, …, 1).
 
 
 ## Generative AI
-I used copilot to read to coursework instructions to understand what is expected for each part, I also used claude to help me code writing my results into a csv file and asked to explain how to code for each strategy. I used chatgpt to aid me in coding my figures and tables in the jupyter notebook.
+I used copilot to read to coursework instructions to understand what is expected for each part, I also used claude to help me code writing my results into a csv file and asked to explain how to code for each strategy. I used chatgpt to aid me in coding my figures and tables in the jupyter notebook and the figures produced by case_study.py. The AIs helped/aided me by debugging the code I wrote.
 
