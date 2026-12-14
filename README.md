@@ -13,7 +13,7 @@ The zip file contains:
 - code/coursework3_greedy.py : Greedy selection implementation (from the course repository)
 - code/coursework3_setup.py : DATASETS, DISTANCES, DTW_WINDOWS, GRIDS, N_RESAMPLES, load_resample(from the course repository)
 - README.md
-- coursework_analysis.ipynb : Jupyter notebook showing figures and tables used in my analysis for paper.pdf
+
 
 ## How to run
 ``` bash
@@ -65,6 +65,7 @@ Tuning, weighting and selection use LOOCV on the training data only. The test da
 
 requirements and rules from the instructions are adhered to.
 
+I used Jupyter Notebook python code to create figures and tables for analysis in the report.
 ## Output of results.csv
 strategy ∈ {A_full, A_tuned, A_grid, A_top_m, A_bagged, B_best, B_full, B_weighted, B_greedy}.
 
